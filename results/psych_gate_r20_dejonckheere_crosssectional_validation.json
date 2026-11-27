@@ -1,0 +1,140 @@
+{
+  "design": {
+    "source": "Dejonckheere et al. 2019 / openESM 0012_dejonckheere",
+    "esm_design": "14 days, 7 prompts per day; analysis retains observed complete affect records",
+    "criterion": "baseline CES-D mean-item score (cross-sectional external scale, not a prospective outcome)",
+    "valence_definition": "mean(happy, relaxed) - mean(sad, angry, stressed)",
+    "inertia_definition": "Pearson correlation of valence at adjacent scheduled beeps within a calendar day; overnight pairs excluded",
+    "bootstrap": "3000 participant bootstrap resamples",
+    "boundary": "convergent validation/replication only; source article already addressed related affect dynamics and depressive symptoms"
+  },
+  "cohort": {
+    "n": 100,
+    "usable_observations": {
+      "median": 90.0,
+      "range": [
+        57,
+        98
+      ]
+    },
+    "adjacent_within_day_pairs": {
+      "median": 72.0,
+      "range": [
+        34,
+        84
+      ]
+    }
+  },
+  "repeatability": {
+    "mean_valence": {
+      "n": 100,
+      "half_window_pearson_r": 0.830250083894309,
+      "bootstrap_interval": [
+        0.7505834232511631,
+        0.8895223209279352
+      ],
+      "median_usable_observations_full_series": 90.0
+    },
+    "sd_valence": {
+      "n": 100,
+      "half_window_pearson_r": 0.6627801425840476,
+      "bootstrap_interval": [
+        0.5336384507542582,
+        0.774168572372418
+      ],
+      "median_usable_observations_full_series": 90.0
+    },
+    "inertia_valence": {
+      "n": 100,
+      "half_window_pearson_r": 0.290210290516925,
+      "bootstrap_interval": [
+        0.11466576024603849,
+        0.4584454500893333
+      ],
+      "median_usable_observations_full_series": 90.0
+    }
+  },
+  "cross_sectional_construct_validity": {
+    "correlations": {
+      "mean_valence": {
+        "pearson_r": -0.4359402991656291,
+        "bootstrap_interval": [
+          -0.6178775232829066,
+          -0.22549850416843736
+        ]
+      },
+      "sd_valence": {
+        "pearson_r": 0.2261458603877366,
+        "bootstrap_interval": [
+          0.03874583129445062,
+          0.39284112747849276
+        ]
+      },
+      "inertia_valence": {
+        "pearson_r": 0.0007880463129430389,
+        "bootstrap_interval": [
+          -0.22914227661175657,
+          0.2199980784524079
+        ]
+      }
+    },
+    "models": {
+      "mean": {
+        "apparent_r2": 0.19004394443661832,
+        "out_of_bag_r2_median": 0.13538075471547495,
+        "out_of_bag_r2_interval": [
+          -0.3203449931236661,
+          0.330267461618592
+        ]
+      },
+      "mean_sd": {
+        "apparent_r2": 0.20952748626437767,
+        "out_of_bag_r2_median": 0.1274232188020033,
+        "out_of_bag_r2_interval": [
+          -0.31789630411587894,
+          0.3196242684561633
+        ],
+        "out_of_bag_delta_r2_vs_mean": {
+          "apparent": 0.019483541827759354,
+          "median": 0.008007659126784916,
+          "bootstrap_interval": [
+            -0.1988407427456011,
+            0.06465879886701738
+          ]
+        }
+      },
+      "mean_inertia": {
+        "apparent_r2": 0.1958520362974039,
+        "out_of_bag_r2_median": 0.10897177486721582,
+        "out_of_bag_r2_interval": [
+          -0.34615355399534814,
+          0.3064522006135215
+        ],
+        "out_of_bag_delta_r2_vs_mean": {
+          "apparent": 0.005808091860785569,
+          "median": -0.0067320283442755535,
+          "bootstrap_interval": [
+            -0.1759178470139701,
+            0.029255363887355744
+          ]
+        }
+      },
+      "mean_sd_inertia": {
+        "apparent_r2": 0.21801987836814551,
+        "out_of_bag_r2_median": 0.10100862659442872,
+        "out_of_bag_r2_interval": [
+          -0.3598415609180031,
+          0.29401130091633454
+        ],
+        "out_of_bag_delta_r2_vs_mean": {
+          "apparent": 0.027975933931527197,
+          "median": -0.01076131661144536,
+          "bootstrap_interval": [
+            -0.2988048005448935,
+            0.07469998930790787
+          ]
+        }
+      }
+    }
+  }
+}

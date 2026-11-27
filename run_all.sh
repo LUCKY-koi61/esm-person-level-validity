@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python analysis_python/psych_gate_r17_aligned_decision_metrics.py
+python analysis_python/psych_gate_r9b_blanke_replication.py
+python analysis_python/psych_gate_r20_dejonckheere_crosssectional_validation.py
+python analysis_python/psych_gate_r18_prospective_decision_utility.py
+Rscript analysis/01_fried_2022_external_validation.R
+Rscript analysis/07_fried_foldwise_inertia_sensitivity.R
+Rscript analysis/05_fried_common_cohort_budget_comparison.R
+Rscript analysis/06_geschwind_paired_difference_inference.R
+python scripts/create_v12_figures.py

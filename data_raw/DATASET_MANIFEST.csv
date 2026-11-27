@@ -1,0 +1,11 @@
+dataset_or_file,expected_repository_path,sha256_audited_source,provenance,source_url
+Sicorello preprocessed,data_raw/sicorello/sders_pre.csv,83d4e25072930da031280ec2eb28a7aa4926a16945a35a4c11d2654367afb76e,Author public release; listed in the Sicorello source record.,https://github.com/MaurizioSicorello/SDERSvalid_Analysis/blob/main/data/SDERSvalid_DailyLife_data_preprocessed.csv
+Sicorello harmonized,data_raw/sicorello/0073_sicorello_ts.tsv,bcc848ddafe76e24e71f5566e8d48e6ac19f9aeb1bf81b66e0b4557473acafd1,openESM dataset 0073.,https://openesmdata.org/datasets/0073_sicorello/
+Blanke Study 1,data_raw/blanke/Blanke2020_study1.sav,f3e383e3b4bd191188db98ec78a440d63fd14a6488a00bb5dd76cfa609c6f133,openESM dataset 0059.,https://openesmdata.org/datasets/0059_blanke/
+Dejonckheere time series,data_raw/dejonckheere/0012_dejonckheere_ts.tsv,2cabd3f416f2dd5707b1623de5ac8cdba5de2834616e2a8df2a52e8c5473bf53,openESM dataset 0012.,https://openesmdata.org/datasets/0012_dejonckheere/
+Dejonckheere static,data_raw/dejonckheere/0012_dejonckheere_static.tsv,4e96861a915c06f7ba8c938bf32fedf4624b6857257b1cab8a28f2294a4ef7e7,openESM dataset 0012.,https://openesmdata.org/datasets/0012_dejonckheere/
+Kuczynski,data_raw/kuczynski/0039_kuczynski_ts.tsv,e5881d535fc47e02c6d13ac658152e99465892ea84f2ee935f6f5346bfc6ed75,openESM dataset 0039.,https://openesmdata.org/datasets/0039_kuczynski/
+Fried EMA,data_raw/fried_2022/clean_ema.csv,951ac1f145dcd61c1457fbb3580b20353f5e1094fe24ece2def24b6fa3fdd58f,Public OSF archive: https://osf.io/erp7v/.,https://osf.io/erp7v/
+Fried surveys,data_raw/fried_2022/clean_prepost.csv,bf5635b34509d6d20e03be93da3cad52169e747e3202fa9c46f1ba71e30ac8b1,Public OSF archive: https://osf.io/erp7v/.,https://osf.io/erp7v/
+Geschwind time series,data_raw/geschwind_2013/0010_geschwind_ts.tsv,811f41aeaeb8dbfaa67ca8f8a5387d222701c42fc316f9eb3d61326d138bc8ee,openESM harmonized release; Zenodo DOI 10.5281/zenodo.17347473.,https://doi.org/10.5281/zenodo.17347473
+Geschwind static,data_raw/geschwind_2013/0010_geschwind_static.tsv,159da00094e03bc1d078f300622324e7a7d11cbc9793fce6a704dfb973a1708f,openESM harmonized release; Zenodo DOI 10.5281/zenodo.17347473.,https://doi.org/10.5281/zenodo.17347473

@@ -1,0 +1,14 @@
+"metric","estimate","bootstrap_ci_low","bootstrap_ci_high"
+"analytic_participants",109,NA,NA
+"median_early_observations",25,NA,NA
+"median_late_observations",25,NA,NA
+"median_early_lag_pairs",20,NA,NA
+"median_late_lag_pairs",19,NA,NA
+"mean_rank_correlation",0.698465067339289,0.58207982367073,0.782110687768059
+"mean_top_decile_recall",0.545454545454545,0.272727272727273,0.818181818181818
+"inertia_rank_correlation",0.160439254934668,-0.0244839344867114,0.35018911066376
+"inertia_top_decile_recall",0.272727272727273,0,0.545454545454545
+"inertia_eb_rank_correlation",0.164285052358447,-0.0111391069765672,0.345509560582934
+"inertia_eb_top_decile_recall",0.363636363636364,0,0.545454545454545
+"inertia_eb_early_tau2_fisher_z",0.0452043850803159,NA,NA
+"inertia_eb_late_tau2_fisher_z",0.297056120366013,NA,NA

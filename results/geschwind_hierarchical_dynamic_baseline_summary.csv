@@ -1,0 +1,10 @@
+"metric","estimate","bootstrap_ci_low","bootstrap_ci_high"
+"rank_correlation",0.168631266796404,-0.00440037323461359,0.328664890592569
+"top_decile_recall",0.363636363636364,0.0833333333333333,0.545454545454545
+"analytic_participants",109,NA,NA
+"early_fixed_slope",0.254960015671258,NA,NA
+"late_fixed_slope",0.244098633269363,NA,NA
+"early_random_slope_sd",0.159421067411289,NA,NA
+"late_random_slope_sd",0.209765099554326,NA,NA
+"early_pairs",2392,NA,NA
+"late_pairs",2075,NA,NA

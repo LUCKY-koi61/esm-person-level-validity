@@ -1,0 +1,10 @@
+# Source data are not redistributed in this repository
+data_raw/*
+!data_raw/README.md
+!data_raw/DATASET_MANIFEST.csv
+
+# Local analysis products
+*.Rhistory
+*.RData
+__pycache__/
+.DS_Store
